@@ -136,7 +136,7 @@ export function PostThreadAnswers({ postId, postAuthorId, currentUser, initialAn
             className="input-field"
             placeholder="Share the reasoning, steps, tradeoffs, or resource that helped you solve it."
           />
-          <button className="btn-primary w-fit" disabled={isPosting}>
+          <button type="submit" className="btn-primary w-fit" disabled={isPosting}>
             {isPosting ? <Loader2 className="h-4 w-4 animate-spin" /> : <Send className="h-4 w-4" />}
             {isPosting ? "Posting..." : "Post answer"}
           </button>
