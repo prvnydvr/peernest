@@ -1,0 +1,3 @@
+## 2026-05-24 - Explicit Accessibility Elements in Web Forms and Fallbacks
+**Learning:** Avatar components with visual fallbacks require aria-labels alongside an alt attribute on the primary image to ensure equivalent experiences for screen readers. Furthermore, interactive form elements, notably submit buttons, must explicitly define type="submit" to meet baseline web accessibility standards and ensure deterministic behavior across browsers and assistive devices.
+**Action:** Always include explicit aria-labels on generic <div> elements used for image fallbacks, verify primary <img> tags have relevant alt attributes, and systematically enforce type="submit" on all form action buttons rather than relying on default behaviors.
