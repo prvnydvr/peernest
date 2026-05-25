@@ -78,7 +78,7 @@ export function AppShell({
                 </div>
               </Link>
               <form action="/api/auth/sign-out" method="post" className="mt-2">
-                <button className="flex w-full items-center gap-3 rounded-xl px-3 py-2 text-sm font-semibold text-slate-500 transition-all duration-300 hover:-translate-y-0.5 hover:bg-slate-900 hover:text-white hover:shadow-md">
+                <button type="submit" className="flex w-full items-center gap-3 rounded-xl px-3 py-2 text-sm font-semibold text-slate-500 transition-all duration-300 hover:-translate-y-0.5 hover:bg-slate-900 hover:text-white hover:shadow-md">
                   <LogOut className="h-4 w-4" />
                   Sign out
                 </button>

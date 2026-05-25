@@ -68,7 +68,7 @@ export function ProfileSettingsForm({
         Skills
         <input name="skills" defaultValue={user.skills.join(", ")} className="input-field" />
       </label>
-      <button className="btn-primary w-fit" disabled={pending}>
+      <button type="submit" className="btn-primary w-fit" disabled={pending}>
         {pending ? <Loader2 className="h-4 w-4 animate-spin" /> : <Save className="h-4 w-4" />}
         {pending ? "Saving..." : "Save profile"}
       </button>

@@ -89,7 +89,7 @@ export function ResourceShareForm({
         Tags
         <input name="tags" placeholder="os, notes, semester" className="input-field" />
       </label>
-      <button className="btn-primary" disabled={pending}>
+      <button type="submit" className="btn-primary" disabled={pending}>
         {pending ? <Loader2 className="h-4 w-4 animate-spin" /> : <Share2 className="h-4 w-4" />}
         {pending ? "Sharing..." : "Share resource"}
       </button>

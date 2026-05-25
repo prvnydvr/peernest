@@ -49,7 +49,7 @@ export function MessageComposer({
       {conversationId ? <input type="hidden" name="conversationId" value={conversationId} /> : null}
       <div className="grid gap-3 px-5 pb-5">
         <textarea name="body" required rows={3} className="input-field" placeholder="Write a clear, useful message..." />
-        <button className="btn-primary w-fit" disabled={pending}>
+        <button type="submit" className="btn-primary w-fit" disabled={pending}>
           {pending ? <Loader2 className="h-4 w-4 animate-spin" /> : <Send className="h-4 w-4" />}
           {pending ? "Sending..." : "Send"}
         </button>
