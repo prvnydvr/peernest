@@ -81,7 +81,7 @@ export function AskPostForm({ communities }: { communities: CommunitySummary[] }
         Tags
         <input name="tags" placeholder="graphs, os, hackathon" className="input-field" />
       </label>
-      <button className="btn-primary w-fit" disabled={pending}>
+      <button type="submit" className="btn-primary w-fit" disabled={pending}>
         {pending ? <Loader2 className="h-4 w-4 animate-spin" /> : <ArrowRight className="h-4 w-4" />}
         {pending ? "Publishing..." : "Publish post"}
       </button>

@@ -136,7 +136,7 @@ export default async function SignUpPage({
               <p className="text-sm leading-6 text-muted">
                 By creating an account, you can ask questions, join communities, share resources, and build reputation.
               </p>
-              <button className="btn-primary">
+              <button type="submit" className="btn-primary">
                 Create profile
                 <ArrowRight className="h-4 w-4" />
               </button>

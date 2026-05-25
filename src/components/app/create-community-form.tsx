@@ -52,7 +52,7 @@ export function CreateCommunityForm() {
         Color
         <input name="topicColor" type="color" defaultValue="#0f766e" className="h-11 rounded-lg border border-border bg-white px-2" />
       </label>
-      <button className="btn-primary" disabled={pending}>
+      <button type="submit" className="btn-primary" disabled={pending}>
         {pending ? <Loader2 className="h-4 w-4 animate-spin" /> : <Plus className="h-4 w-4" />}
         {pending ? "Creating..." : "Create community"}
       </button>

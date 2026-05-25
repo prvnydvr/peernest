@@ -76,7 +76,7 @@ async function SignInForm({ action }: { action: string }) {
           Password
           <input name="password" type="password" required minLength={8} className="input-field" placeholder="Password123!" />
         </label>
-        <button className="btn-primary mt-1 w-full">
+        <button type="submit" className="btn-primary mt-1 w-full">
           Sign in
           <ArrowRight className="h-4 w-4" />
         </button>
