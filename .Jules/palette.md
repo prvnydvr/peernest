@@ -1,0 +1,3 @@
+## 2024-05-27 - [Avatar Component Accessibility]
+**Learning:** Fallback elements that substitute images (like an initials `<div>`) must be explicitly marked with `role="img"` and an `aria-label` so screen readers interpret them as the missing image, rather than just reading out disconnected initials. Also, `title` attributes provide a cheap but effective native tooltip for users who hover.
+**Action:** When creating Avatar or Profile components with fallback states, always mirror the `alt` text of the primary image to the `aria-label` and `title` of the fallback container while applying `role="img"`.
