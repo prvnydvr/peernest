@@ -1,0 +1,3 @@
+## 2024-05-24 - Accessible visual fallbacks for avatars
+**Learning:** When using non-semantic elements like `<div>` to represent an image (such as an Avatar fallback displaying initials), screen readers will not inherently recognize them as images or announce their content in an accessible way. Also, missing alt text on the main avatar image means screen readers miss critical context.
+**Action:** Always assign `role="img"` and `aria-label={name}` to visual fallback containers, and add `alt={name}` to the primary `img`. Include `title={name}` on both to provide native hover tooltips for sighted users.
