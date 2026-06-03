@@ -1,0 +1,3 @@
+## 2026-06-03 - [Accessible Avatar Fallbacks]
+**Learning:** For non-semantic elements functioning as images (e.g., a `<div>` displaying user initials in an Avatar fallback), they need `role="img"` alongside an `aria-label` to guarantee screen readers interpret and announce them properly. Also, `title` attributes on these elements provide native hover tooltips. Both are critical for a fully accessible and complete UX.
+**Action:** When building custom image fallbacks or visual placeholders, always assign `role="img"`, provide a descriptive `aria-label`, and consider a `title` attribute for mouse users.
