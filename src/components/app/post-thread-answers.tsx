@@ -276,6 +276,7 @@ function AnswerVoteButton({
     <button
       type="button"
       aria-label={value === 1 ? "Upvote answer" : "Downvote answer"}
+      title={value === 1 ? "Upvote answer" : "Downvote answer"}
       aria-pressed={active}
       disabled={disabled || pending}
       onClick={onClick}

@@ -73,6 +73,7 @@ export function FloatingNav() {
             onClick={() => setOpen((v) => !v)}
             className="md:hidden ml-1 inline-flex h-8 w-8 items-center justify-center rounded-full text-foreground hover:bg-foreground/5"
             aria-label="Toggle menu"
+            title="Toggle menu"
             aria-expanded={open}
             aria-controls="mobile-menu"
           >
