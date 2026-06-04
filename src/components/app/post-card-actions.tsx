@@ -91,6 +91,7 @@ export function PostCardActions({ postId, redirectTo, initialState, mode }: Post
         type="button"
         className="icon-button"
         aria-label={state.isBookmarked ? "Remove bookmark" : "Save bookmark"}
+        title={state.isBookmarked ? "Remove bookmark" : "Save bookmark"}
         aria-pressed={state.isBookmarked}
         disabled={bookmarkPending}
         onClick={toggleBookmark}
@@ -137,6 +138,7 @@ function VoteButton({
     <button
       type="button"
       aria-label={value === 1 ? "Upvote" : "Downvote"}
+      title={value === 1 ? "Upvote" : "Downvote"}
       aria-pressed={active}
       disabled={pending}
       onClick={onClick}

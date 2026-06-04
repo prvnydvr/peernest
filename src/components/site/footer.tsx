@@ -51,6 +51,7 @@ export function Footer() {
                   key={s.label}
                   href={s.href}
                   aria-label={s.label}
+                  title={s.label}
                   className="group inline-flex h-9 w-9 items-center justify-center rounded-full border border-border/60 bg-card/60 backdrop-blur text-muted-foreground hover:text-foreground hover:border-primary/40 hover:bg-card transition-colors"
                 >
                   <s.icon className="h-3.5 w-3.5" />
